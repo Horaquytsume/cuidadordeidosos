@@ -6,7 +6,8 @@
     
     background-image: url("img/renovando.png");
     
-    background-size: -1500px;
+    background-size: cover;
+    background-position: center;
     
     
   
@@ -19,7 +20,6 @@
   }
   header h1 {
     color: rgb(20, 221, 247); 
-    text-align: arial;
     text-align: center; 
     
   }
@@ -103,7 +103,6 @@ main h2 {
     
     margin-bottom: 12px;
     
-    text-align: arial;
     font-size: 12pt;
   
    text-align: center;

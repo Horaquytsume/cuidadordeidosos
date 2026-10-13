@@ -1,84 +1,44 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Renovando Vidas</title>
-    <link rel="stylesheet" href="style.css">
-    
-    -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato | Renovando Vidas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-   
-    <header>
-        <h1>Renovando Vidas</h1>
-        
-        <nav>
-            <ul>
-                <li><a href="index.html"> Home </a></li>
-                <li><a href="historia.html"> História </a></li>
-                <li><a href="cardapio.html"> Cardápio </a></li>
-                <li><a href="contato.html"> Contato </a></li>
-                <li><a href="localizacao.html"> Localização </a></li>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-       <h2> Contato </h2>
-    
-         <form>
-             <input type="text" placeholder="Nome Completo" required>
-             <input type="email" placeholder="E-mail" required>
-             <span>
-                
-                 <input type="radio" name="sexo" value="Masculino"> Masculino 
-                 <input type="radio" name="sexo" value="Feminino"> Feminino
-                 <input type="radio" name="sexo" value="Outros"> Outros  
-                </span>
-                
-                <select>
-                   <option>Elogio</option>
-                   <option>Sugestão</option>
-                   <option>Crítica</option>
-                   <option>Dúvidas</option>
-                   <option>Outros</option>
-                </select>
-               
-                <textarea>Mensagem</textarea>
-                
-                <input type="submit" value="Enviar"> 
-         </form> 
-        
-    </main>
-   
-    <footer>
-        <div id="end">
-            <p>Rua Valsa dos casais, 79 - São Paulo - SP</p>
-            <p>CEP (12345-678) - Telfone: 11-9-12345678</p>
-            <p>E-mail: contato@coffedrinkbrasil.com.br</p>
-        </div>
-       
-        <div id="redes">
-            <a href="http://www.facebook.com" target="_blank">
-                <img src="img/cafeteria/img/facebook.png">
-            </a>
-            <a href="http://www.instagram.com" target="_blank">
-                <img src="img/cafeteria/img/instagram.png">
-            </a>
-            <a href="http://www.youtube.com" target="_blank">
-                <img src="img/cafeteria/img/youtube.png">
-            </a>
-            <a href="http://www.twitter.com" target="_blank">
-                <img src="img/cafeteria/img/twitter.png">
-            </a>
-        </div>
-    </footer>
-
-
+<header>
+  <h1>Renovando Vidas</h1>
+  <nav aria-label="Navegação principal">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="historia.html">História</a></li>
+      <li><a href="quemsomos.html">Quem somos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="localizacao.html">Localização</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <h2>Contato</h2>
+  <p>Entre em contato pelo telefone ou e-mail informados no rodapé.</p>
+  <form>
+    <label for="nome">Nome completo</label>
+    <input id="nome" type="text" placeholder="Seu nome" autocomplete="name" required>
+    <label for="email">E-mail</label>
+    <input id="email" type="email" placeholder="seu@email.com" autocomplete="email" required>
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" placeholder="Escreva sua mensagem" rows="6" required></textarea>
+    <p>Este formulário é demonstrativo e ainda não envia mensagens.</p>
+    <button type="button" disabled>Envio não configurado</button>
+  </form>
+</main>
+<footer>
+  <div id="end">
+    <p>Rua Valsa dos Casais, 79 — São Paulo — SP</p>
+    <p>CEP: 12345-678 · Telefone: <a href="tel:+5511966551122">(11) 96655-1122</a></p>
+    <p>E-mail: <a href="mailto:contato@renovandovidas.com.br">contato@renovandovidas.com.br</a></p>
+  </div>
+</footer>
 </body>
-
 </html>
