@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Apoio a pacientes e famílias">
+  <rect x="8" y="8" width="224" height="224" rx="28" fill="#f3f1fb" stroke="#ccc4ef" stroke-width="2"/>
+  <circle cx="120" cy="100" r="56" fill="#e4dff8"/>
+  <path d="M72 102 L120 62 L168 102" fill="none" stroke="#5b4db7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 98 V138 H156 V98" fill="#ffffff" stroke="#5b4db7" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="107" cy="109" r="7" fill="#0d8a8f"/>
+  <path d="M96 134 C96 123 101 118 107 118 C113 118 118 123 118 134 Z" fill="#0d8a8f"/>
+  <circle cx="133" cy="109" r="7" fill="#5b4db7"/>
+  <path d="M122 134 C122 123 127 118 133 118 C139 118 144 123 144 134 Z" fill="#5b4db7"/>
+  <text x="120" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0c3b3e">Apoio a pacientes</text>
+  <text x="120" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0c3b3e">e famílias</text>
+</svg>
