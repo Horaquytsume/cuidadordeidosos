@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Cuidado humanizado">
+  <rect x="8" y="8" width="224" height="224" rx="28" fill="#fef6ee" stroke="#f2d3b3" stroke-width="2"/>
+  <circle cx="120" cy="100" r="56" fill="#fce8d2"/>
+  <circle cx="96" cy="82" r="13" fill="#0d8a8f"/>
+  <path d="M74 134 C74 114 84 103 96 103 C108 103 118 114 118 134 Z" fill="#0d8a8f"/>
+  <circle cx="144" cy="86" r="12" fill="#e06d53"/>
+  <path d="M124 134 C124 116 133 106 144 106 C155 106 164 116 164 134 Z" fill="#e06d53"/>
+  <path d="M120 75 C120 75 112 68 112 63 C112 60 115 58 117.5 58 C119 58 120 59 120 60 C120 59 121 58 122.5 58 C125 58 128 60 128 63 C128 68 120 75 120 75 Z" fill="#e06d53"/>
+  <text x="120" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0c3b3e">Cuidado</text>
+  <text x="120" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0c3b3e">humanizado</text>
+</svg>
