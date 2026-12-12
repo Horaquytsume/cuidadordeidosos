@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Cuidados e atenção">
+  <rect x="8" y="8" width="224" height="224" rx="28" fill="#eefaf9" stroke="#b2e4e4" stroke-width="2"/>
+  <circle cx="120" cy="100" r="56" fill="#d5f2f2"/>
+  <path d="M120 142 C120 142 74 112 74 83 C74 68 86 58 99 58 C108 58 116 63 120 70 C124 63 132 58 141 58 C154 58 166 68 166 83 C166 112 120 142 120 142 Z" fill="#0d8a8f"/>
+  <rect x="115" y="79" width="10" height="32" rx="3" fill="#ffffff"/>
+  <rect x="104" y="90" width="32" height="10" rx="3" fill="#ffffff"/>
+  <text x="120" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#0c3b3e">Cuidados e atenção</text>
+</svg>
