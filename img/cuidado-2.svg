@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Acompanhamento diário">
+  <rect x="8" y="8" width="224" height="224" rx="28" fill="#edf7fc" stroke="#b5dcf0" stroke-width="2"/>
+  <circle cx="120" cy="100" r="56" fill="#d4ecfa"/>
+  <circle cx="120" cy="100" r="38" fill="#ffffff" stroke="#0c7c9e" stroke-width="6"/>
+  <polyline points="120,76 120,100 137,110" fill="none" stroke="#0c7c9e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="148" cy="128" r="14" fill="#18a385"/>
+  <polyline points="141,128 146,133 156,123" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0c3b3e">Acompanhamento</text>
+  <text x="120" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0c3b3e">diário</text>
+</svg>
